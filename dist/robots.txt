@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moon-walk-69pz.vercel.app/sitemap.xml
